@@ -400,7 +400,8 @@ static esp_err_t motor_handler(httpd_req_t *req) {
   } else if (motorNum == 2) {
     motor2Speed = map(motorSpeed, 0, 255, 0, 255); // Map slider value to motor speed range
     // Control your second motor using motor2Speed
-    analogWrite(gpRm, abs(motor2Speed)); // Assuming PWM control  }
+    analogWrite(gpRm, abs(motor2Speed)); // Assuming PWM control  
+  
 }
 
   httpd_resp_set_hdr(req, "Access-Control-Allow-Origin", "*");
